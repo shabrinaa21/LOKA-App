@@ -174,8 +174,8 @@ function persist(){localStorage.setItem('loka_v2_orders',JSON.stringify(orders))
 function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',3000)}
 function togglePassword(){let p=document.getElementById('password');p.type=p.type==='password'?'text':'password';document.querySelector('.show-pass').textContent=p.type==='password'?'Lihat':'Sembunyikan'}
 let supabase = null;
-const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY';
+const SUPABASE_URL = 'https://lnmqxbmitgumpcwwoxor.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_-fYDCVtxsh8prz7WdM3YtQ_bPCVF_H1';
 
 function setAuthMessage(id,message,type='error'){
  const el=document.getElementById(id);
